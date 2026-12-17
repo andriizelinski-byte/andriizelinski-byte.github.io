@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andrii Zelinskyi portfolio</title>
+<meta name="claude:search" content="A one-page portfolio website for a 2D artist and Unity game developer. It shows looping gameplay clips of finished 2D games, Spine character animations, game art, UI, backgrounds, portraits and a logo, plus education, experience and contacts. Bold poster look with a coral hero band, deep teal and dark sections. Also called a game artist showreel or CV site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121014);--ink:light-dark(#16131a,#f1eee8);--mute:light-dark(#5d5862,#aaa4ad);--hot:#ff5a36;--deep:#123c46;--sun:#ffd23f;--card:light-dark(#fff,#1c1920);--line:light-dark(#e6e1d8,#2c2830)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Syne,Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,52px);margin-bottom:12px}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 32px}
+a{color:inherit}
+video,img{display:block;width:100%;height:auto;background:#0d0b10}
+.cap{font-size:14px;color:var(--mute);margin-top:8px}
+img,video{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--hot);color:#16131a;display:flex;gap:18px;align-items:center;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:Syne,sans-serif;font-size:20px;margin-right:auto}
+nav a{text-decoration:none;font-weight:600;padding:10px 2px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+</style>
+<nav>
+  <b>Andrii Zelinskyi</b>
+  <a href="#games">Games</a><a href="#animation">Animation</a><a href="#art">Art</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+
+<style>
+.hero{background:var(--hot);color:#16131a;padding-top:clamp(24px,4vw,48px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero .wrap{max-width:1640px}
+.hero h1{font-size:clamp(38px,4.6vw,66px);font-weight:800}
+.hero p{font-size:18px;max-width:44ch;margin:20px 0 26px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tags span{background:#16131a;color:#fff;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none;background:#16131a;color:#fff}
+.btn.alt{background:transparent;color:#16131a;border:2px solid #16131a}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.reel{border-radius:20px;overflow:hidden;box-shadow:14px 14px 0 #16131a}
+.hero .cap{color:#16131a;opacity:.8}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>2D artist and game developer</h1>
+      <p>Painter by training, game developer for more than 10 years. I paint the art, animate it in Spine and build the mechanics in Unity, so my games play well and look finished.</p>
+      <div class="tags"><span>10+ years on Steam</span><span>23 released games</span><span>2D art · UI · logos</span><span>Spine animation</span><span>Unity · C#</span><span>Game design</span></div>
+      <div class="btns"><a class="btn" href="#games">See the games</a><a class="btn alt" href="#contact">Hire me</a></div>
+    </div>
+    <div>
+      <div class="reel"><video src="media/spin.mp4" autoplay muted loop playsinline aria-label="Game intro: title screen, camera flight through clouds, menu, and cards spiralling into the deck"></video></div>
+      <div class="cap">Game intro: title, camera flight, menu and a card spiral. Logo, art, VFX and animation in Unity.</div>
+    </div>
+  </div>
+</header>
+
+<style>
+#why .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:start}
+#why blockquote{margin:0;font-family:Syne,sans-serif;font-size:clamp(26px,3.4vw,40px);line-height:1.15}
+#why blockquote b{color:var(--hot)}
+#why p{margin:0 0 16px;max-width:62ch;font-size:17px}
+@media(max-width:760px){#why .wrap{grid-template-columns:1fr}}
+</style>
+<section id="why" class="band">
+  <div class="wrap">
+    <blockquote>I paint, animate and code. <b>10+ years</b> in games.</blockquote>
+    <div>
+      <p>I've been making games for over 10 years. I draw, animate and code, so I can take a 2D game from idea to a finished build.</p>
+      <p>I'm looking for a team where I can do what I love and grow.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#games{background:var(--deep);color:#f1eee8}
+#games .lead,#games .cap{color:#b9cbd0}
+.proj{display:grid;gap:clamp(28px,4vw,48px)}
+.pc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.pc:nth-child(even) .vid{order:2}
+.pc .vid{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pc .tall{max-width:420px}
+.pc .meta{color:var(--sun);font-weight:600;font-size:14px;margin-bottom:10px}
+.pc h3{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+.pc ul{padding-left:18px;margin:12px 0 0;color:#dbe5e7}
+.pc li{margin-bottom:4px}
+@media(max-width:760px){.pc{grid-template-columns:1fr}.pc:nth-child(even) .vid{order:0}.pc .tall{max-width:none}}
+</style>
+<section id="games" class="band">
+  <div class="wrap">
+    <h2>Games I've built</h2>
+    <p class="lead">Real gameplay, recorded in Unity. Art, UI, animation and mechanics are my work.</p>
+    <div class="proj">
+      <article class="pc">
+        <div class="vid tall"><video src="media/cards.mp4" autoplay muted loop playsinline aria-label="Card battle gameplay with combo effects"></video></div>
+        <div>
+          <div class="meta">Blades &amp; Dates · Steam · card battler</div>
+          <h3>Blades &amp; Dates</h3>
+          <p>Play number cards in lanes, chain combos and break the opponent's health bar.</p>
+          <ul><li>Card logic, combos and shop</li><li>Cards, UI and hit effects</li><li>Character art and Spine animation</li><li>Game logo and Steam header</li></ul>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="vid"><video src="media/idle.mp4" autoplay muted loop playsinline aria-label="Idle studio management game"></video></div>
+        <div>
+          <div class="meta">Unity · idle tycoon</div>
+          <h3>Studio idle tycoon</h3>
+          <p>Hire characters, unlock rooms and grow passive income while the building comes alive.</p>
+          <ul><li>Economy, upgrades and offline earnings</li><li>Room unlocks and hiring system</li><li>All pixel art and UI</li></ul>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="vid"><video src="media/bar.mp4" autoplay muted loop playsinline aria-label="Cocktail bar game with recipes and shaking"></video></div>
+        <div>
+          <div class="meta">Unity · cocktail bar sim</div>
+          <h3>Night-shift bartender</h3>
+          <p>Guests order cocktails; read the recipe, pour, add ice and shake to the rhythm.</p>
+          <ul><li>Order, recipe and pouring systems</li><li>Rhythm shaking mechanic</li><li>Pixel art bar, characters and UI</li></ul>
+        </div>
+      </article>
+      <article class="pc">
+        <div class="vid"><video src="media/glass.mp4" autoplay muted loop playsinline aria-label="Stained glass puzzle being assembled"></video></div>
+        <div>
+          <div class="meta">Blades &amp; Dates · mini-game</div>
+          <h3>Stained-glass puzzle</h3>
+          <p>Drag shattered pieces back into the window frame; wrong pieces are rejected with feedback.</p>
+          <ul><li>Drag-and-snap puzzle logic</li><li>Stained-glass artwork cut into pieces</li><li>Effects and hints</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+#animation{background:#16131a;color:#f1eee8}
+#animation .lead,#animation .cap{color:#aaa4ad}
+.anim{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,2fr);gap:20px;align-items:start}
+.faces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.faces figure,.wild{margin:0}
+.faces video,.wild video{border-radius:12px}
+.faces figcaption,.wild figcaption{font-size:14px;color:#aaa4ad;margin-top:6px}
+@media(max-width:760px){.anim{grid-template-columns:1fr}.wild{max-width:260px}.faces{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="animation" class="band">
+  <div class="wrap">
+    <h2>Spine animation</h2>
+    <p class="lead">Idle loops, breathing, hair and cloth movement, and full facial expression sets that switch in game.</p>
+    <div class="anim">
+      <figure class="wild"><video src="media/wild.mp4" autoplay muted loop playsinline aria-label="Animated slot Wild symbol"></video><figcaption>Slot Wild symbol</figcaption></figure>
+      <div class="faces" id="faces"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:8px 0 36px}
+.flow div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.flow b{display:block;font-family:Syne,sans-serif;font-size:18px;margin-bottom:4px}
+.flow span{color:var(--mute);font-size:14px}
+.flow div:last-child{background:var(--hot);color:#16131a;border-color:var(--hot)}
+.flow div:last-child span{color:#16131a}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:40px}
+.ba figure{margin:0}.ba img{border-radius:14px}
+.gal{columns:3 280px;column-gap:16px}
+.gal button{display:block;width:100%;padding:0;border:0;margin:0 0 16px;background:none;cursor:zoom-in;break-inside:avoid;text-align:left;color:inherit;font:inherit}
+.gal img{border-radius:14px;transition:transform .2s}
+.gal button:hover img{transform:scale(1.015)}
+.gal button:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:14px}
+.gal span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+h3.sub{font-size:24px;margin:0 0 14px}
+@media(max-width:700px){.flow{grid-template-columns:1fr 1fr}}
+</style>
+<section id="art" class="band">
+  <div class="wrap">
+    <h2>Art, UI and logos</h2>
+    <p class="lead">Backgrounds, game UI, slot art, logos and painted portraits. I use AI for fast drafts; the composition, the paint-over and the final image are mine.</p>
+    <div class="flow">
+      <div><b>Sketch</b><span>Idea, composition, silhouette</span></div>
+      <div><b>AI draft</b><span>Fast variations</span></div>
+      <div><b>Paint-over</b><span>Repainted by hand in Photoshop</span></div>
+      <div><b>In game</b><span>Sliced, animated, running in Unity</span></div>
+    </div>
+    <h3 class="sub">One room, two stages</h3>
+    <div class="ba">
+      <figure><img src="media/room1.jpg" alt="Empty room background" loading="lazy" width="1090" height="1600"><figcaption class="cap">Empty room</figcaption></figure>
+      <figure><img src="media/room2.jpg" alt="Same room, fully furnished" loading="lazy" width="1090" height="1600"><figcaption class="cap">Furnished: decor unlocks in game</figcaption></figure>
+    </div>
+    <div class="gal" id="gallery"></div>
+  </div>
+</section>
+
+<style>
+#about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.me{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 30%;border-radius:20px;margin-bottom:28px;box-shadow:12px 12px 0 var(--hot)}
+.tl{display:grid;gap:10px;margin:18px 0}
+.tl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;border-left:4px solid var(--hot);padding:6px 0 6px 14px}
+.tl b{font-family:Syne,sans-serif}.tl span{color:var(--mute)}
+.skills{display:grid;gap:14px;align-content:start}
+.sk{display:grid;grid-template-columns:8em minmax(0,1fr);gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sk b{font-weight:600}.sk span{color:var(--mute)}
+@media(max-width:760px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band">
+  <div class="wrap">
+    <div>
+      <img class="me" src="img/me.jpg" alt="Andrii Zelinskyi in a white shirt beside a street mural" width="1100" height="825">
+      <h2>About me</h2>
+      <p>Academic art training in Kyiv: BA in Easel Painting at the Mykhailo Boychuk Kyiv State Academy of Decorative and Applied Arts and Design, 2016–2020, and MA in Easel Painting at the National Academy of Fine Arts and Architecture (NAOMA), 2022–2024.</p>
+      <p>More than 10 years making 2D games released on Steam. I worked directly on 23 released games: on some as the 2D artist, on others doing both art and code. Apart from Blades &amp; Dates, titles and studios are under NDA; only safe-for-work samples are shown here. All artwork © Andrii Zelinskyi; please don't reuse without permission.</p>
+      <div class="tl">
+        <div><b>2024 – now</b><span>2D artist and game developer, commercial Steam games</span></div>
+        <div><b>2015 – 2022</b><span>2D artist and game developer, commercial Steam games, alongside art academy studies</span></div>
+      </div>
+      <p>I'm looking for a role as a 2D artist, 2D game developer, technical artist or game designer.</p>
+    </div>
+    <div class="skills" id="skills"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:#16131a;color:#f1eee8}
+#contact h2{color:var(--sun)}
+.ct{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:24px}
+.ct a{display:block;border:1px solid #3a3540;border-radius:14px;padding:18px;text-decoration:none}
+.ct a:hover,.ct a:focus-visible{border-color:var(--hot)}
+.ct small{display:block;color:#aaa4ad;font-size:13px}
+.ct b{font-weight:600;overflow-wrap:anywhere}
+footer{background:#16131a;color:#7d7782;padding:20px max(5vw,16px);font-size:14px;border-top:1px solid #2c2830}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1400px);max-height:94vh}
+dialog::backdrop{background:rgba(10,8,12,.88)}
+dialog img{max-height:88vh;width:auto;max-width:100%;border-radius:10px;margin:auto}
+dialog button{position:fixed;top:12px;right:12px;min-width:48px;min-height:48px;border-radius:50%;border:0;background:#fff;color:#16131a;font-size:24px;cursor:pointer}
+</style>
+<section id="contact" class="band">
+  <div class="wrap">
+    <h2>Let's make a game</h2>
+    <p class="lead" style="color:#cfc9d2">Open to full-time roles and freelance. I reply within a day.</p>
+    <div class="ct">
+      <a href="mailto:andrii.work@ukr.net"><small>Email</small><b>andrii.work@ukr.net</b></a>
+      <a href="https://t.me/Andrii_Zelinskyi"><small>Telegram</small><b>@Andrii_Zelinskyi</b></a>
+      <a href="tel:+380931067738"><small>Phone</small><b>+380 93 106 77 38</b></a>
+      <a href="cv.pdf" download><small>CV</small><b>Download PDF</b></a>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Andrii Zelinskyi · 2D artist &amp; game developer</footer>
+<dialog id="lb"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></dialog>
+
+<script>
+{
+const faces=[['face_E1','Idle smile'],['face_Happy','Laugh'],['face_Surprise','Surprise'],['face_Breath','Breathing idle'],['face_Confused','Embarrassed'],['face_Sad','Sad']];
+document.getElementById('faces').innerHTML=faces.map(([f,t])=>`<figure><video src="media/${f}.mp4" autoplay muted loop playsinline aria-label="${t} expression"></video><figcaption>${t}</figcaption></figure>`).join('');
+const art=[['arena','Mobile arena game: HUD, avatars, ability buttons'],['egypt','Slot background, Egyptian palace'],['slot','Slot game: reels, symbols, jackpot UI'],['logo','Game logo for a Steam release'],['night','Visual novel background, night'],['portrait1','Painted portrait'],['portrait3','Painted portrait, gold leaf'],['portrait2','Monochrome portrait study'],['sketch','Character expression sheet']];
+document.getElementById('gallery').innerHTML=art.map(([f,t])=>`<button type="button" data-src="media/${f}.jpg"><img src="media/${f}.jpg" alt="${t}" loading="lazy"><span>${t}</span></button>`).join('');
+const skills=[['Art','Painting, 2D characters, backgrounds, UI, logos'],['Animation','Spine: rigging, meshes, expressions, Unity runtime'],['Engine','Unity, C#'],['Game design','Core loops, economy, puzzles, mini-games'],['Tools','Photoshop, Spine, Unity, AI image tools'],['Experience','23 released games on Steam, 10+ years'],['Education','MA in Easel Painting, NAOMA, Kyiv, 2024']];
+document.getElementById('skills').innerHTML=skills.map(([a,b])=>`<div class="sk"><b>${a}</b><span>${b}</span></div>`).join('');
+document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.gal button'))e.preventDefault()});
+document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+document.querySelectorAll('video').forEach(v=>{v.setAttribute('controlslist','nodownload noremoteplayback');v.disablePictureInPicture=true});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.getElementById('gallery').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lbi.src=b.dataset.src;lbi.alt=b.querySelector('img').alt;try{lb.showModal()}catch(_){}});
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true});
+}
+</script>
+</body>
+</html>
